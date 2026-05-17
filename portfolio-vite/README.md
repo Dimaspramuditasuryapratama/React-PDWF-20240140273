@@ -1,7 +1,7 @@
 # Portfolio Website — React + Vite + Tailwind CSS
 
 **Tugas Praktikum PDW — Modul 14**  
-Nama: Ahmad Rizki | NIM: 2021XXXXXXX
+Nama: Dimas Pramudita Surya Pratama | NIM: 20240140273
 
 ---
 
